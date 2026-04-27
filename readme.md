@@ -1,0 +1,3 @@
+- I explore pythons async module
+- compare time taken between sync and async. (nearly 35 times with 100 calls)
+- 
